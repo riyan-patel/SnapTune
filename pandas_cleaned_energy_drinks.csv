@@ -1,0 +1,7 @@
+Drink Name,Brand,Flavor,Calories,Caffeine (mg),Sugar (g),Price (USD),Carbonated,Color,Artificial Sweeteners,Taurine (mg),Sodium (mg),Vegan Friendly,Popularity Score,Notes
+Bang Watermelon,Bang,Watermelon,241,199,0,1.85,TRUE,Orange,FALSE,286.0,351.0,FALSE,3.8,Seasonal
+Xyience Berry,Xyience,Berry,237,130,0,3.68,FALSE,Green,FALSE,385.0,225.33,TRUE,1.0,Seasonal
+Red Bull Energy,Red Bull,Original,110,80,27,2.5,TRUE,Clear,TRUE,335.5,288.17,TRUE,8.5,Popular
+Monster Energy,Monster,Original,210,160,54,2.0,TRUE,Green,FALSE,335.5,288.17,FALSE,7.2,None
+Rockstar Energy,Rockstar,Original,250,160,63,2.25,TRUE,Blue,FALSE,335.5,288.17,FALSE,6.8,High sugar
+AMP Energy,AMP,Original,220,142,58,1.99,TRUE,Clear,FALSE,335.5,288.17,FALSE,5.5,None

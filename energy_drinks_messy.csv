@@ -1,0 +1,12 @@
+Drink Name,Brand,Flavor,Calories,Caffeine Content,Caffeine (mg),Sugar (g),Price (USD),Carbonated,Color,Artificial Sweeteners,Taurine (mg),Sodium (mg),Vegan Friendly,Popularity Score,Notes
+Bang Watermelon,Bang,Watermelon,241 kcal,?,199 mg,0 g,$1.85,1,Orange,0,286 mg,351 mg,0,3.8,Seasonal
+?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?
+Xyience Berry,Xyience,Berry,237 kcal,?,130 mg,0 g,$3.68,0,Green,0,385 mg,225.33 mg,1,1.0,Seasonal
+Celsius Coffee Blend,Celsius,Coffee,?,?,?,?,?,?,?,?,?,?,?,?,?
+?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?
+Bang Original,Bang,Original,?,?,?,?,?,?,?,?,?,?,?,?,?
+Red Bull Energy,Red Bull,Original,110 kcal,?,80 mg,27 g,$2.50,1,?,1,?,?,1,8.5,Popular
+Monster Energy,Monster,Original,210 kcal,?,160 mg,54 g,$2.00,1,Green,0,?,?,0,7.2,?
+Rockstar Energy,Rockstar,Original,250 kcal,?,160 mg,63 g,$2.25,1,Blue,0,?,?,0,6.8,High sugar
+NOS Original,NOS,Original,?,?,?,?,?,?,?,?,?,?,?,?,?
+AMP Energy,AMP,Original,220 kcal,?,142 mg,58 g,$1.99,1,?,0,?,?,0,5.5,None
