@@ -1,0 +1,7 @@
+Drink Name,Brand,Flavor,Calories,Caffeine (mg),Sugar (g),Price (USD),Carbonated,Color,Artificial Sweeteners,Taurine (mg),Sodium (mg),Vegan Friendly,Popularity Score,Notes
+Bang Watermelon,Bang,Watermelon,241.0,199,0.0,1.85,FALSE,Orange,FALSE,286.0,351.0,FALSE,3.8,Seasonal
+Xyience Berry,Xyience,Berry,237.0,130,0.0,3.68,FALSE,Green,FALSE,385.0,225.33,TRUE,1.0,Seasonal
+Bang Original,Bang,Original,151.6,300,13.2,1.99,FALSE,Blue,FALSE,492.75,200.0,FALSE,4.2,Seasonal
+NOS Original,NOS,Original,160.0,160,39.0,1.29,TRUE,Yellow,TRUE,492.75,40.0,TRUE,2.5,New flavor
+Red Bull Original,Red Bull,Original,110.0,80,27.0,2.99,TRUE,Clear,FALSE,1000.0,105.0,FALSE,8.7,None
+Reign Zero Sugar,Reign,Tropical,10.0,300,0.0,1.89,FALSE,Clear,TRUE,300.0,200.0,TRUE,7.2,Popular with athletes
